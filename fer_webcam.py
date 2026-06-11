@@ -2,10 +2,9 @@ import cv2
 import numpy as np
 from tensorflow.keras.models import load_model
 
-# Load your trained model
 model = load_model(r"C:\Users\hp\OneDrive\Desktop\EmotionsProject\fer_cnn_aug.h5")  
 
-# Emotion labels
+
 emotion_labels = ['Angry', 'Disgust', 'Fear', 'Happy', 'Sad', 'Surprise', 'Neutral']
 
 # Load Haar cascade for face detection
@@ -43,4 +42,3 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
-# to run, go to cmd, copy folder path and then copy the file path. separate file created for recomendation system. this is only for emotion detection
